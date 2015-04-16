@@ -9,6 +9,6 @@ Links to pages describing the inner workings of each file will be presented thro
 SPACE FOR FLOWCHART
 
 
-The pipeline is executed on either single files or all non-calibration fits files in a given directory using the 'main.csh' or 'main_all.csh' files.  The main_all.csh script is used to go through the header keywords on each fits file in the directory indicated and run 'main.csh' on all of them. Therefore, critically, the 'main.csh' is the real trigger for the pipeline. 
+The pipeline is executed on either single files or all non-calibration fits files in a given directory using the '[main.csh](https://github.com/georgezhou/hsfu23/wiki/main.csh)' or '[main_all.csh](https://github.com/georgezhou/hsfu23/wiki/main_all.csh)' files.  The main_all.csh script is used to go through the header keywords on each fits file in the directory indicated and run 'main.csh' on all of them. Therefore, critically, the 'main.csh' is the real trigger for the pipeline. 
 
 Inputs for these and other scripts are contained in the config_file and param_file. 
