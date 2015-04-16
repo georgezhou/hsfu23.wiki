@@ -11,4 +11,5 @@ SPACE FOR FLOWCHART
 
 The pipeline is executed on either single files or all non-calibration fits files in a given directory using the '[main.csh](https://github.com/georgezhou/hsfu23/wiki/main.csh)' or '[main_all.csh](https://github.com/georgezhou/hsfu23/wiki/main_all.csh)' files.  The main_all.csh script is used to go through the header keywords on each fits file in the directory indicated and run 'main.csh' on all of them. Therefore, critically, the 'main.csh' is the real trigger for the pipeline. 
 
-Inputs for these and other scripts are contained in the config_file and param_file. 
+Inputs for these and other scripts are contained in the config_file and param_file. The config_file is very self-explanatory, and should be the file changed before every reduction that sets up the reduction options. The param_file is a settings file for the inner workings of the pipeline, with definitions that should be explained in later steps of this documentation. 
+
