@@ -13,3 +13,6 @@ The pipeline is executed on either single files or all non-calibration fits file
 
 Inputs for these and other scripts are contained in the config_file and param_file. The config_file is very self-explanatory, and should be the file changed before every reduction that sets up the reduction options. The param_file is a settings file for the inner workings of the pipeline, with definitions that should be explained in later steps of this documentation. 
 
+---------------------------
+
+Once the '[main.csh](https://github.com/georgezhou/hsfu23/wiki/main.csh)' file is executed, the first step is to reduce the image being given as an input. The script [reduce_image.csh](https://github.com/georgezhou/hsfu23/wiki/reduce_image.csh) is used for this purpose. 
